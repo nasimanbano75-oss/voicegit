@@ -1,0 +1,8 @@
+# Direct dependency baseline for Python 3.11; not a complete transitive lock.
+chatterbox-tts==0.1.7
+gradio==6.8.0
+torch==2.6.0
+torchaudio==2.6.0
+numpy==1.26.4
+soundfile==0.13.1
+pydub==0.25.1

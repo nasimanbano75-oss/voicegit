@@ -1,0 +1,6 @@
+# Optional: real Gradio/SoundFile integration tests with a mocked speech backend.
+# No Torch, model weights, or voice recordings are required.
+numpy==1.26.4
+gradio==6.8.0
+soundfile==0.13.1
+pydub==0.25.1

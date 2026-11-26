@@ -1,0 +1,2 @@
+# Model-free tests use the project's audio helper functions only.
+numpy>=1.26,<3

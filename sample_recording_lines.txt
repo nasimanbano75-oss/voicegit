@@ -1,0 +1,23 @@
+====================================================================
+HINGLISH VOICE CLONING — 3 SAMPLE RECORDING LINES (8–10 SECONDS EACH)
+====================================================================
+Recording Tips:
+- Quiet room mein mic se ~6–8 inch door rakh kar record karein.
+- Background fan/AC band rakhein; pop filter ya halka angle use karein.
+- Har clip 8 se 10 second ki honi chahiye aur .wav format (24kHz ya 44.1kHz mono) best rehta hai.
+- Har mood ko naturally feel karke bolein — AI aapki energy aur cadence usi clip se copy karega.
+
+--------------------------------------------------------------------
+1) CONFIDENT & ENERGETIC (Hook / Storytelling Punch) — ~8-9 seconds
+--------------------------------------------------------------------
+"आज मैं आपको एक ऐसी real story सुनाने वाला हूँ, जिसने अठारह सौ उनचास में पूरी दुनिया की economy बदल कर रख दी थी! ध्यान से सुनिए, क्योंकि इसका एक-एक twist आपको हैरान कर देगा।"
+
+--------------------------------------------------------------------
+2) CALM & CONVERSATIONAL (Warm / Relatable Explanation) — ~8-10 seconds
+--------------------------------------------------------------------
+"देखिए, जब हम रोज़मर्रा के decisions लेते हैं, तो अक्सर छोटे-छोटे details को ignore कर देते हैं। लेकिन असल में, उन्हीं simple habits से हमारी life का सबसे बड़ा difference बनता है।"
+
+--------------------------------------------------------------------
+3) CURIOUS / QUESTIONING (Suspense / Intrigue) — ~8-10 seconds
+--------------------------------------------------------------------
+"लेकिन एक सेकंड... आपने कभी सोचा है कि बिना internet और बिना किसी modern technology के, वो पूरा system आखिर इतने सालों तक कैसे चलता रहा? इसके पीछे का सच क्या था?"
